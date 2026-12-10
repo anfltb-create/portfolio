@@ -7,7 +7,7 @@
 #hetras .hetras-phone { left: 33%; top: 2%; width: 34%; }
 #hetras .screen { font-size: 0; line-height: 0; }
 #hetras .screen img { display: block; width: 100%; height: auto; margin: 0; padding: 0; border: 0; vertical-align: top; }
-#hetras .screen img + img { margin-top: -1px; }
+
 @media (max-width: 600px) {
   #hetras .hetras-photo { aspect-ratio: 1 / 1.15; }
   #hetras .hetras-phone { left: 23%; width: 54%; top: 0; }

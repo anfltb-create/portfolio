@@ -6,7 +6,7 @@ a:hover { text-decoration: underline; }
 main { padding: 60px 16px; text-align: center; }
 h1 { margin: 0; font-size: clamp(36px,7vw,84px); font-weight: 400; letter-spacing: -.05em; }
 main > p { margin: 12px 0 48px; font-size: 14px; }
-.detail-images { max-width: 860px; margin: auto; display: grid; gap: 20px; }
+.detail-images { max-width: 860px; margin: auto; display: block; font-size: 0; line-height: 0; }
 .detail-images img { display: block; width: 100%; height: auto; background: white; }
 .back { display: inline-block; margin-top: 48px; border-bottom: 1px solid; padding-bottom: 8px; }
-@media (max-width: 600px) { main { padding: 36px 8px; } .detail-images { gap: 10px; } }
+@media (max-width: 600px) { main { padding: 36px 8px; } }
