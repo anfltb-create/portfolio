@@ -1,0 +1,13 @@
+/* HETRAS: 기존 포트폴리오 레이아웃은 유지합니다. */
+@media (min-width: 1101px) {
+  .index-list li { height: 125rem; }
+  .index-list li:not(:last-child)::after { top: 111rem; }
+}
+#hetras .hetras-photo { aspect-ratio: 910 / 650; }
+#hetras .hetras-phone { left: 17%; top: 2%; width: 29%; }
+#hetras .hetras-phone-secondary { left: 51%; top: 12%; width: 29%; }
+#hetras .screen img { display: block; }
+@media (max-width: 600px) {
+  #hetras .hetras-phone { left: 11%; width: 35%; }
+  #hetras .hetras-phone-secondary { left: 53%; width: 35%; }
+}
