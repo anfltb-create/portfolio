@@ -4,10 +4,11 @@
   .index-list li:not(:last-child)::after { top: 111rem; }
 }
 #hetras .hetras-photo { aspect-ratio: 910 / 650; }
-#hetras .hetras-phone { left: 17%; top: 2%; width: 29%; }
-#hetras .hetras-phone-secondary { left: 51%; top: 12%; width: 29%; }
-#hetras .screen img { display: block; }
+#hetras .hetras-phone { left: 33%; top: 2%; width: 34%; }
+#hetras .screen { font-size: 0; line-height: 0; }
+#hetras .screen img { display: block; width: 100%; height: auto; margin: 0; padding: 0; border: 0; vertical-align: top; }
+#hetras .screen img + img { margin-top: -1px; }
 @media (max-width: 600px) {
-  #hetras .hetras-phone { left: 11%; width: 35%; }
-  #hetras .hetras-phone-secondary { left: 53%; width: 35%; }
+  #hetras .hetras-photo { aspect-ratio: 1 / 1.15; }
+  #hetras .hetras-phone { left: 23%; width: 54%; top: 0; }
 }
