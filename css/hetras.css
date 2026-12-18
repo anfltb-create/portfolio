@@ -13,5 +13,6 @@
   #hetras .hetras-phone { left: 23%; width: 54%; top: 4%; }
 }
 
-/* Crop only the 10px white export margin at the very top of the mockup. */
-#hetras .screen img:first-child { margin-top: -1.162791%; }
+/* Keep the first artwork flush: remove the export padding and 1px of resampling bleed. */
+#hetras .screen { background: #66899d; }
+#hetras .screen img:first-child { margin-top: calc(-1.162791% - 1px); }
