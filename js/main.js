@@ -135,5 +135,5 @@ function enableScrollHint(screen) {
 
 document.fonts.ready.then(() => {
   if (!reducedMotion.matches)
-    document.querySelectorAll(".screen").forEach(enableScrollHint);
+    document.querySelectorAll(".screen:not(#hetras .screen)").forEach(enableScrollHint);
 });
