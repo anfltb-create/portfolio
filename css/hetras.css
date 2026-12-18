@@ -12,3 +12,6 @@
   #hetras .hetras-photo { aspect-ratio: 1 / 1.20; }
   #hetras .hetras-phone { left: 23%; width: 54%; top: 4%; }
 }
+
+/* Crop only the 10px white export margin at the very top of the mockup. */
+#hetras .screen img:first-child { margin-top: -1.162791%; }
